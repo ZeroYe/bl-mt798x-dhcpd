@@ -17,6 +17,7 @@
 	};
 
 	config {
+		u-boot,mmc-env-partition = "ubootenv";
 		bootcmd = "mtkboardboot";
 		blink_led = "blue:status";
 		system_led = "red:status";
